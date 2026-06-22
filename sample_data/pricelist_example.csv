@@ -1,0 +1,15 @@
+article,name,series,color,unit,price
+ACR-CL-001,Classic Ridge Cap,Classic,Red,pcs,4.50
+ACR-CL-002,Classic Ridge Cap,Classic,Brown,pcs,4.50
+ACR-CL-003,Classic Ridge Cap,Classic,Graphite,pcs,4.50
+ACR-PR-001,Premium Valley Flashing,Premium,Green,m,8.20
+ACR-PR-002,Premium Valley Flashing,Premium,Brown,m,8.20
+ACR-PR-003,Premium Valley Flashing,Premium,Graphite,m,8.75
+ACR-ST-001,Standard Hip Tile,Standard,Red,pcs,3.10
+ACR-ST-002,Standard Hip Tile,Standard,Brown,pcs,3.10
+ACR-ST-003,Standard Hip Tile,Standard,Graphite,pcs,3.40
+ACR-CL-010,Classic Eave Protector,Classic,Red,m,5.00
+ACR-CL-011,Classic Eave Protector,Classic,Green,m,5.00
+ACR-PR-010,Premium Eave Protector,Premium,Graphite,m,6.80
+ACR-ST-010,Standard End Cap,Standard,Red,pcs,1.90
+ACR-ST-011,Standard End Cap,Standard,Brown,pcs,1.90
