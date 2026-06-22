@@ -1,5 +1,7 @@
 # onec-price-updater
 
+[![CI](https://github.com/demonewgenij-maker/onec-price-updater/actions/workflows/ci.yml/badge.svg)](https://github.com/demonewgenij-maker/onec-price-updater/actions/workflows/ci.yml)
+
 A clean, testable Python toolkit for updating nomenclature prices in **1C / 1Enterprise** from
 supplier CSV price-lists — with dry-run safety, retry logic, and a human-readable diff report.
 
